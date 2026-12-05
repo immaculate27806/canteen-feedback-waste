@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976029303407",
+    "project_id": "canteen-feedback-waste-27806",
+    "storage_bucket": "canteen-feedback-waste-27806.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976029303407:android:41aadd4f71bd93e71fc39a",
+        "android_client_info": {
+          "package_name": "com.example.canteen_feedback_waste"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA18HI98a7ao1KXLHfh_oJZJW-Ksb93YOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
