@@ -1,22 +1,23 @@
 ﻿# Canteen Feedback & Waste
 
+![Poster](screenshots/poster.png)
+
 **Project No. 85 - Campus Life**
 
 > The kitchen finally hears the dining hall, and the bins prove it.
 
 ---
 
-## Download APK
-
-[![Download APK](https://img.shields.io/badge/Download-APK-green?style=for-the-badge)](https://github.com/immaculate27806/canteen-feedback-waste/releases)
+[![Download APK](https://img.shields.io/badge/Download-APK%20v1.0.0-brightgreen?style=for-the-badge)](https://github.com/immaculate27806/canteen-feedback-waste/releases)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ---
 
-## About the App
+## About
 
-**Canteen Feedback & Waste** is a Flutter mobile application that helps school and university canteens understand what students think about meals and measure how much food is wasted.
+A Flutter mobile application that helps school and university canteens understand what students think about meals and measure how much food is wasted.
 
 **Three user roles:**
 - **Student** - View menu, rate meals, leave feedback
@@ -75,22 +76,45 @@ The app groups student comments by recurring keywords without any external API:
 - Counts word frequencies across all comments for a meal
 - Surfaces top 5 keywords per meal with occurrence counts
 
-**Example:**
-Comments like *"beans too salty"*, *"very salty beans today"*, *"please reduce salt in beans"*
+**Example:** Comments like "beans too salty", "very salty beans today", "please reduce salt in beans"
 become keywords: **beans (3), salty (2), salt (2)**
 
 ---
 
-## Tech Stack
+## How It Is Built
 
-- **Flutter** - Mobile UI framework
-- **Firebase Authentication** - Email/password sign-in
-- **Cloud Firestore** - Real-time cloud database
-- **Dart** - Programming language
+- **Framework:** Flutter (Dart)
+- **Backend:** Firebase (Cloud Firestore + Firebase Auth)
+- **State Management:** setState (built-in Flutter)
+
+### Folder Structure
+
+```
+lib/
+├── main.dart
+├── firebase_options.dart
+├── screens/
+│   ├── login_screen.dart
+│   ├── daily_menu_screen.dart
+│   ├── rating_screen.dart
+│   ├── dashboard_screen.dart
+│   ├── waste_log_screen.dart
+│   ├── weekly_report_screen.dart
+│   └── staff_home_screen.dart
+├── services/
+│   ├── auth_service.dart
+│   └── firestore_service.dart
+├── models/
+│   ├── menu_item.dart
+│   ├── rating.dart
+│   └── waste_log.dart
+└── utils/
+    └── keyword_grouper.dart
+```
 
 ---
 
-## Getting Started
+## Run It Yourself
 
 1. Clone the repository:
 ```bash
@@ -123,31 +147,8 @@ flutter build apk --release
 
 ---
 
-## Project Structure
+## Author
 
-```
-lib/
-├── main.dart
-├── firebase_options.dart
-├── screens/
-│   ├── login_screen.dart
-│   ├── daily_menu_screen.dart
-│   ├── rating_screen.dart
-│   ├── dashboard_screen.dart
-│   ├── waste_log_screen.dart
-│   ├── weekly_report_screen.dart
-│   └── staff_home_screen.dart
-├── services/
-│   ├── auth_service.dart
-│   └── firestore_service.dart
-├── models/
-│   ├── menu_item.dart
-│   ├── rating.dart
-│   └── waste_log.dart
-└── utils/
-    └── keyword_grouper.dart
-```
-
----
-
-**Developer:** Immaculate Mutarutwa - Project No. 85, Campus Life
+**MUTARUTWA Immaculate**
+Student ID: 27806
+Project No. 85 - Campus Life

@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 400px; font-family: Arial, sans-serif; }
+  .poster {
+    width: 1200px; height: 400px;
+    background: linear-gradient(135deg, #1a5c2a 0%, #2d8a45 50%, #1a5c2a 100%);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 40px 60px; color: white; position: relative;
+  }
+  .left { flex: 1; }
+  .icon { font-size: 80px; margin-bottom: 10px; }
+  .title { font-size: 52px; font-weight: bold; letter-spacing: 3px; line-height: 1.1; }
+  .subtitle { font-size: 18px; opacity: 0.85; margin-top: 12px; }
+  .tagline { font-size: 15px; opacity: 0.7; margin-top: 6px; font-style: italic; }
+  .badges { display: flex; gap: 12px; margin-top: 20px; }
+  .badge { background: rgba(255,255,255,0.2); border-radius: 20px; padding: 6px 18px; font-size: 14px; font-weight: bold; border: 1px solid rgba(255,255,255,0.5); }
+  .right { display: flex; flex-direction: column; gap: 16px; }
+  .card { background: white; border-radius: 12px; width: 200px; padding: 14px; color: #333; }
+  .card-title { font-size: 12px; font-weight: bold; color: #2d8a45; margin-bottom: 8px; text-transform: uppercase; }
+  .bar { height: 7px; background: #e0e0e0; border-radius: 4px; margin: 5px 0; }
+  .bar.g { background: #2d8a45; }
+  .bar.w90 { width: 90%; }
+  .bar.w70 { width: 70%; }
+  .bar.w50 { width: 50%; }
+  .bar.w40 { width: 40%; }
+  .bottom { position: absolute; bottom: 20px; left: 60px; font-size: 13px; opacity: 0.75; }
+  .bottom2 { position: absolute; bottom: 20px; right: 60px; font-size: 13px; opacity: 0.75; }
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="left">
+    <div class="title">CANTEEN FEEDBACK</div>
+    <div class="title">& WASTE</div>
+    <div class="subtitle">Rate Meals &bull; Track Waste &bull; Improve the Menu</div>
+    <div class="tagline">The kitchen finally hears the dining hall, and the bins prove it.</div>
+    <div class="badges">
+      <span class="badge">Flutter</span>
+      <span class="badge">Firebase</span>
+      <span class="badge">Firestore</span>
+      <span class="badge">Dart</span>
+    </div>
+  </div>
+  <div class="right">
+    <div class="card">
+      <div class="card-title">Meal Ratings</div>
+      <div class="bar g w90"></div>
+      <div class="bar g w70"></div>
+      <div class="bar w50"></div>
+      <div class="bar g w40"></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Waste Tracking</div>
+      <div class="bar w90"></div>
+      <div class="bar g w70"></div>
+      <div class="bar w50"></div>
+      <div class="bar g w40"></div>
+    </div>
+  </div>
+  <div class="bottom">MUTARUTWA Immaculate &nbsp;|&nbsp; Student ID: 27806</div>
+  <div class="bottom2">Project No. 85 &nbsp;|&nbsp; Campus Life</div>
+</div>
+</body>
+</html>
